@@ -2,7 +2,7 @@ import * as allure from "allure-js-commons";
 import { runtimeConfig } from "../../src/config/runtime.config";
 import { test } from "../../src/fixtures/landing.fixture";
 
-test("Scenario 3: switch and preserve the landing page language", async ({ landingPage }) => {
+test("Scenario 4: Переключение языка на лендинге", async ({ landingPage }) => {
   await allure.parentSuite("Landing page");
   await allure.suite("Localization");
   await allure.description(

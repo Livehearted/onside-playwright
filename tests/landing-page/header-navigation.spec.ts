@@ -2,7 +2,7 @@ import * as allure from "allure-js-commons";
 import { runtimeConfig } from "../../src/config/runtime.config";
 import { test } from "../../src/fixtures/landing.fixture";
 
-test("Scenario 1: navigate through header sections", async ({ landingPage }) => {
+test("Scenario 3: Навигация по разделам через хедер", async ({ landingPage }) => {
   await allure.parentSuite("Landing page");
   await allure.suite("Header navigation");
   await allure.description(
